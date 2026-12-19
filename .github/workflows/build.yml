@@ -8,7 +8,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack project
-        run: unzip -q worldfood-mod-1.21.1.zip
+        run: |
+          unzip -q worldfood-mod-1.21.1.zip
+          sed -i 's/import net.minecraft.item.FoodComponent;/import net.minecraft.component.type.FoodComponent;/' worldfood-mod-1.21.1/src/main/java/com/worldfood/WorldFood.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
