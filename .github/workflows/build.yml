@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack project
-        run: unzip -q worldfood-v3.zip
+        run: unzip -q worldfood-v4.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
